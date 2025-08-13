@@ -1,0 +1,29 @@
+/usr
+|
++--local
+|   |
+|   +--cvsroot
+|   |    |
+|   |    +--CVSROOT
+         |      (administrative files)
+         | 
+         +--gnu
+         |   |
+         |   +--diff
+         |   |   (source code to GNU diff)
+         |   |
+         |   +--rcs
+         |   |   (source code to RCS)
+         |   |
+         |   +--cvs
+         |       (source code to CVS)
+         | 
+         +--yoyodyne
+             |
+             +--tc
+             |   |
+             |   +--man
+             |   | 
+             |   +--testing
+             |
+             +--(other Yoyodyne software)
